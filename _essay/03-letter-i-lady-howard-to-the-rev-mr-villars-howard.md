@@ -2,7 +2,7 @@
 title: LETTER I - LADY HOWARD TO THE REV. MR. VILLARS Howard Grove, Kent.
 order: 3
 ---
-## LETTER I - LADY HOWARD TO THE REV. MR. VILLARS Howard Grove, Kent.
+## **LETTER I - LADY HOWARD TO THE REV. MR. VILLARS Howard Grove, Kent.**
 
 CAN any thing, my good Sir, be more painful to a friendly mind, than a
       necessity of communicating disagreeable intelligence? Indeed it is
