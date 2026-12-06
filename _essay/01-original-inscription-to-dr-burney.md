@@ -31,7 +31,8 @@ order: 1
 </pre>
 
 
----
+{% include essay/new-section.html %}
+
 **CONTENTS**
 
 ORIGINAL INSCRIPTION: TO DR. BURNEY
