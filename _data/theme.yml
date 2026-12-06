@@ -18,12 +18,10 @@
 # - Collection objectid: demo_001
 #
 image-style: half-image                # full-image, half-image, or no-image
-featured-image: /assets/img/6053cover.jpg
+featured-image: "https://rbkclocalstudies.wordpress.com/wp-content/uploads/2015/05/000-evalina-cover.jpg"
 featured-image-credit: "This is a cover of the Evelina, Or, the History of a Young
-  Lady's Entrance into the World by Burney, Fanny, 1752-1840 as extracted from Project
-  Gutenberg; it can be found here: https://www.gutenberg.org/ebooks/6053"
-featured-image-alt-text: "Cover image of Evelina, Or, the History of a Young Lady's
-  Entrance into the World"                                                         # Add alt text for accessibility
+  Lady's Entrance into the World by Frances Burney, 1903 edition"
+featured-image-alt-text: "Cover image of Evelina, Or, the History of a Young Lady's Entrance into the World"                                                         # Add alt text for accessibility
 
 
 # NAVIGATION FEATURES
@@ -52,7 +50,7 @@ keyboard-essay-nav: true
 #          gregynog, ashendene, custom
 # ────────────────────────────────────────────────────────────────────────
 
-color-theme: default
+color-theme: aldine
 
 #### BUILT-IN THEMES (printing-history references)
 # idaho     — USDA, 1958 Douglas-fir cloth, gold stamp · dark green navbar · Spectral
@@ -128,7 +126,7 @@ font-cdn:                         # only set if base/display-font-family is cust
 # The print hub is available at /print/ once added to config-nav.csv.
 #
 print:
-  author: "Burney, Fanny, 1752-1840"
+  author: "Frances Burney"
   institution:             # Institution shown on cover page
   cover-subtitle:          # Subtitle line beneath site title on book cover
   cover-image: false       # true/false — show featured-image on book cover by default
