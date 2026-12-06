@@ -8,7 +8,7 @@ authors:
   - Fanny Burney
   - Burney, Fanny, 1752-1840
 language: "en"
-publication_date: "2004-07-01"
+publication_date: "1778"
 rights: Public domain in the USA.
 gutenberg_url: "https://www.gutenberg.org/ebooks/6053"
 extracted_at: "2026-12-06T19:54:30.744549"
@@ -25,7 +25,7 @@ subjects:
   - Debutantes -- Fiction
 
 # Cover Image
-cover_image: "assets/img/6053cover.jpg"
+cover_image: "https://rbkclocalstudies.wordpress.com/wp-content/uploads/2015/05/000-evalina-cover.jpg"
 cover_urls:
   - "https://www.gutenberg.org/cache/epub/6053/images/cover.jpg"
   - "https://www.gutenberg.org/cache/epub/6053/images/cover.png"
